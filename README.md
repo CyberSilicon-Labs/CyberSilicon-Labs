@@ -1,132 +1,145 @@
-<div align="center"><img src="https://capsule-render.vercel.app/api?type=waving&height=250&color=0:020617,35:0C4A6E,70:0891B2,100:06B6D4&text=AMBUJ%20GUPTA&fontSize=65&fontColor=FFFFFF&fontAlignY=38&desc=ENGINEERING%20IDEAS%20INTO%20REALITY&descSize=17&descAlignY=60&animation=fadeIn" width="100%"/><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2500&pause=900&color=22D3EE&center=true&vCenter=true&width=750&lines=AI+POWERED+DEVELOPER;ANDROID+%26+WEB+DEVELOPER;UI%2FUX+DESIGN+ENTHUSIAST;AI+CONTENT+CREATOR;BUILDING+THE+FUTURE+WITH+TECHNOLOGY" /><br/>📍 Kanpur, India 🇮🇳
+<div align="center">
 
-"GitHub" (https://github.com/AmbujGupta) • "Explore My Projects" (https://github.com/AmbujGupta?tab=repositories)
+<!-- Header Banner -->
+<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:020617,35:0C4A6E,70:0891B2,100:06B6D4&text=CyberSilicon%20Labs&fontSize=56&fontColor=FFFFFF&fontAlignY=38&desc=Ambuj%20Gupta%20%E2%80%A2%20Engineering%20Ideas%20Into%20Reality&descSize=17&descAlignY=62&animation=fadeIn" width="100%" alt="CyberSilicon Labs Banner" />
 
-</div>---
+<!-- Typing Subtitle -->
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2600&pause=900&color=22D3EE&center=true&vCenter=true&width=720&lines=AI-Powered+App+Developer;Android+%26+Web+Development;UI%2FUX+Design+Enthusiast;AI+Video+Automation+%26+Creative+Tech;Building+Smart+Digital+Products" alt="Typing Animation" />
 
-◈ DEVELOPER PROFILE
+<br />
 
-<div align="center">AMBUJ GUPTA
-
-AI-Powered Developer | Android & Web Development | UI/UX | AI Content Creator
-
-📍 Kanpur, India 🇮🇳
-
-🏢 Creator of Silicon Factory
-
-🌐 Portfolio — Coming Soon
+<!-- Quick Links -->
+<a href="https://github.com/CyberSilicon-Labs?tab=repositories">
+  <img src="https://img.shields.io/badge/Explore-Projects-0891B2?style=for-the-badge&logo=github&logoColor=white" alt="Explore Projects" />
+</a>
+<a href="https://github.com/CyberSilicon-Labs/ADx-Music-V2">
+  <img src="https://img.shields.io/badge/Featured-ADx_Music_V2-8B7CF6?style=for-the-badge&logo=android&logoColor=white" alt="ADx Music V2" />
+</a>
+<img src="https://img.shields.io/badge/Kanpur-India-0C4A6E?style=for-the-badge&logo=googlemaps&logoColor=22D3EE" alt="Kanpur, India" />
 
 </div>
 
-◈ 01 / INTRODUCTION
+---
 
-Hey, I'm Ambuj Gupta.
+## ◈ 01 / About
 
-A technology enthusiast, B.Tech student in Electronics & Communication Engineering, and an AI-powered developer who loves turning ideas into digital experiences.
+Hey, I'm **Ambuj Gupta** — Founder & Creator of **CyberSilicon Labs** (Silicon Factory).
 
-I explore the intersection of software development, artificial intelligence, Android technology, web design, and multimedia production.
+I'm a **B.Tech Electronics & Communication Engineering** student, tech enthusiast, and **AI-powered developer** focused on turning creative ideas into real software, apps, and automated media workflows.
 
-My approach is simple: Learn by building. Improve by experimenting.
+> **Philosophy:** *Learn by building. Improve by experimenting.*
 
 - 🎓 Electronics & Communication Engineering
-- 🤖 AI-powered application development
-- 📱 Android and mobile development
-- 🌐 Modern websites and web interfaces
-- 🎨 UI/UX and digital experience design
-- 🎬 AI-driven video and multimedia production
-- 🔬 Technology research and experimentation
+- 🤖 AI-powered app & automation development
+- 📱 Android & mobile application development
+- 🌐 Modern websites & responsive web interfaces
+- 🎨 UI/UX & Pixel-inspired digital design
+- 🎬 AI-driven video, voice & multimedia automation
+- 🔬 Emerging tech research & rapid prototyping
 
 ---
 
-◈ 02 / TECHNOLOGY STACK
+## ◈ 02 / Tech Stack & Creative Tools
 
-<div align="center">DEVELOPMENT
+<div align="center">
 
-<img src="https://skillicons.dev/icons?i=html,css,js,java,androidstudio,git,github,vscode&theme=dark" />AI & CREATIVE TECHNOLOGY
+### Development
+<img src="https://skillicons.dev/icons?i=html,css,js,java,androidstudio,git,github,vscode&theme=dark" alt="Development Tech Stack" />
 
-<img src="https://skillicons.dev/icons?i=googleai&theme=dark" /><br/>"Google AI Studio" "Prompt Engineering" "AI Video Generation" "AI Image Generation" "AI Voice Generation"
+<br /><br />
 
-"REST APIs" "Responsive Design" "Android Testing" "Cinematic Editing"
+### AI & Creative Automation
+![Google AI Studio](https://img.shields.io/badge/Google_AI_Studio-0F172A?style=flat-square&logo=google&logoColor=22D3EE)
+![Prompt Engineering](https://img.shields.io/badge/Prompt_Engineering-0F172A?style=flat-square&logo=openai&logoColor=22D3EE)
+![AI Video Generation](https://img.shields.io/badge/AI_Video_Automation-0F172A?style=flat-square&logo=ffmpeg&logoColor=22D3EE)
+![AI Image Generation](https://img.shields.io/badge/AI_Image_Generation-0F172A?style=flat-square&logo=adobe&logoColor=22D3EE)
+![AI Voice](https://img.shields.io/badge/AI_Voice_Generation-0F172A?style=flat-square&logo=soundcloud&logoColor=22D3EE)
+![REST APIs](https://img.shields.io/badge/REST_APIs-0F172A?style=flat-square&logo=fastapi&logoColor=22D3EE)
+![Responsive Design](https://img.shields.io/badge/Responsive_UI%2FUX-0F172A?style=flat-square&logo=figma&logoColor=22D3EE)
 
-</div>---
+</div>
 
-◈ 03 / SELECTED PROJECTS
+---
+
+## ◈ 03 / Selected Projects
 
 <table>
-<tr>
-<td width="50%" valign="top">🎵 ADX MUSIC
-
-A music application project combining a web-based interface, API connectivity, Android integration, and media functionality.
-
-"ANDROID" "API" "WEB"
-
-</td>
-<td width="50%" valign="top">🎮 FLAPPY BIRD
-
-A Java-based Android game developed using Code On The Go, exploring mobile game development.
-
-"JAVA" "ANDROID"
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">⚡ SILICONOS
-
-An experimental Android customization and custom ROM project for Samsung Galaxy J2 2016.
-
-"ANDROID" "CUSTOMIZATION"
-
-</td>
-<td width="50%" valign="top">🧾 DIGITAL BILLING
-
-A digital billing and customer management application concept inspired by modern business platforms.
-
-"UI/UX" "APPLICATION DESIGN"
-
-</td>
-</tr>
-</table>---
-
-◈ 04 / DIGITAL UNIVERSE
-
-<div align="center">🚀 SILICON FACTORY
-
-Technology • AI • Software • Electronics
-
-🍳 MINIATURE KITCHEN
-
-Miniature Cooking • Creative Food Visuals
-
-🌌 CURIOSITY COSMO
-
-Science • Space • Universe • Education
-
-</div>Creative Production Pipeline
-
-<div align="center">"RESEARCH" → "SCRIPT" → "GENERATE" → "VOICE" → "EDIT" → "PUBLISH"
-
-</div>I work across educational videos, technology explainers, cinematic storytelling, miniature visuals, science content, AI-generated characters, and promotional media.
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🎵 <a href="https://github.com/CyberSilicon-Labs/ADx-Music-V2">ADx Music V2</a></h3>
+      <p>A clean, modern, ad-free Android music player inspired by Pixel & Material You design, combining local playback with online discovery.</p>
+      <img src="https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white" alt="Android" />
+      <img src="https://img.shields.io/badge/Material_You-8B7CF6?style=flat-square" alt="Material You" />
+      <img src="https://img.shields.io/badge/Ad--Free-06B6D4?style=flat-square" alt="Ad-Free" />
+    </td>
+    <td width="50%" valign="top">
+      <h3>🎮 Flappy Bird (Android)</h3>
+      <p>A Java-based Android arcade game built with Code On The Go while exploring mobile game loops, physics, and touch controls.</p>
+      <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />
+      <img src="https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white" alt="Android" />
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>⚡ SiliconOS</h3>
+      <p>An experimental Android customization & custom ROM project crafted for the Samsung Galaxy J2 (2016).</p>
+      <img src="https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white" alt="Android" />
+      <img src="https://img.shields.io/badge/Custom_ROM-0C4A6E?style=flat-square" alt="Custom ROM" />
+    </td>
+    <td width="50%" valign="top">
+      <h3>🧾 Digital Billing</h3>
+      <p>A digital billing & customer management application concept inspired by modern small-business fintech platforms.</p>
+      <img src="https://img.shields.io/badge/UI%2FUX-0891B2?style=flat-square" alt="UI/UX" />
+      <img src="https://img.shields.io/badge/App_Design-0F172A?style=flat-square" alt="App Design" />
+    </td>
+  </tr>
+</table>
 
 ---
 
-◈ 05 / GITHUB PERFORMANCE
+## ◈ 04 / Digital Universe
 
-<div align="center"><img src="https://github-readme-stats.vercel.app/api?username=AmbujGupta&show_icons=true&hide_border=true&bg_color=020617&title_color=22D3EE&icon_color=06B6D4&text_color=E2E8F0&rank_icon=github" width="100%"/><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AmbujGupta&layout=compact&hide_border=true&bg_color=020617&title_color=22D3EE&text_color=E2E8F0" width="100%"/><img src="https://github-readme-streak-stats.herokuapp.com/?user=AmbujGupta&hide_border=true&background=020617&ring=22D3EE&fire=06B6D4&currStreakLabel=22D3EE&sideLabels=E2E8F0&currStreakNum=FFFFFF&sideNums=FFFFFF" width="100%"/></div>---
+| Channel / Brand | Focus |
+| :--- | :--- |
+| **🚀 Silicon Factory** | Technology • AI • Software • Electronics |
+| **🍳 Miniature Kitchen** | Miniature Cooking • Creative Food Visuals |
+| **🌌 Curiosity Cosmo** | Science • Space • Universe • Education |
 
-◈ 06 / CONTRIBUTION MATRIX
+<div align="center">
 
-<div align="center"><img src="https://raw.githubusercontent.com/AmbujGupta/AmbujGupta/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution Animation"/></div>---
+**Creative AI Production Pipeline**
 
-◈ 07 / THE VISION
+`RESEARCH` → `SCRIPT` → `GENERATE` → `VOICE` → `EDIT` → `PUBLISH`
 
-My goal is to become a versatile technology developer and digital entrepreneur.
+</div>
 
-I want to create meaningful software, explore emerging AI technologies, contribute to open-source communities, and build digital products that make a difference.
+---
 
-<div align="center">"RESEARCH AN IDEA. LEARN THE TECHNOLOGY. BUILD SOMETHING REAL."
+## ◈ 05 / GitHub Stats
 
-<br/><img src="https://capsule-render.vercel.app/api?type=waving&height=150&color=0:06B6D4,50:0C4A6E,100:020617&section=footer" width="100%"/>THANK YOU FOR VISITING MY PROFILE.
+<div align="center">
 
-"INNOVATE • EXPERIMENT • CREATE • REPEAT"
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=CyberSilicon-Labs&show_icons=true&hide_border=true&bg_color=020617&title_color=22D3EE&icon_color=06B6D4&text_color=E2E8F0&rank_icon=github" alt="CyberSilicon-Labs GitHub Stats" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=CyberSilicon-Labs&layout=compact&hide_border=true&bg_color=020617&title_color=22D3EE&text_color=E2E8F0" alt="Top Languages" />
+
+<br />
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=CyberSilicon-Labs&hide_border=true&background=020617&ring=22D3EE&fire=06B6D4&currStreakLabel=22D3EE&sideLabels=E2E8F0&currStreakNum=FFFFFF&sideNums=FFFFFF" alt="GitHub Streak" />
+
+</div>
+
+---
+
+## ◈ 06 / The Vision
+
+Building meaningful software, exploring emerging AI workflows, shipping real Android & web products, and scaling automated creative media — one project at a time.
+
+<div align="center">
+
+> **"RESEARCH AN IDEA. LEARN THE TECHNOLOGY. BUILD SOMETHING REAL."**
+
+<img src="https://capsule-render.vercel.app/api?type=waving&height=130&color=0:06B6D4,50:0C4A6E,100:020617&section=footer" width="100%" alt="Footer Banner" />
+
+**INNOVATE • EXPERIMENT • CREATE • REPEAT**
 
 </div>
